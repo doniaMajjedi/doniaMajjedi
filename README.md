@@ -10,11 +10,11 @@ Android build pipeline on Azure DevOps.
 
 ### Stack
 
-- **Mobile** — Flutter / Dart, React Native
-- **Backend** — Node.js, Express, NestJS, Spring Boot, Firebase Cloud Functions, REST APIs
-- **Front-end** — Angular, React, TypeScript
-- **Data** — Firestore, Realtime Database, MySQL, MongoDB
-- **Tooling** — Azure DevOps (Pipelines, Repos, Boards), Git, Linux, Stripe
+- **Mobile** : Flutter / Dart, React Native
+- **Backend** : Node.js, Express, NestJS, Spring Boot, Firebase Cloud Functions, REST APIs
+- **Front-end** : Angular, React, TypeScript
+- **Data** : Firestore, Realtime Database, MySQL, MongoDB
+- **Tooling** : Azure DevOps (Pipelines, Repos, Boards), Git, Linux, Stripe, Magento,
 
 ### Selected work
 
