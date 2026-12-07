@@ -29,8 +29,7 @@ app in Flutter and Firebase: authentication, movie details, a video player and
 a ChatGPT-based recommendation feature.
 → [my commits](https://github.com/OnsChebi/MovieApp/commits?author=doniaMajjedi)
 
-Both are team projects. The links above point at the original repositories; the
-copies pinned on this profile are my forks of them.
+Both are team projects, pinned above as the original repositories.
 
 ### Certifications
 
