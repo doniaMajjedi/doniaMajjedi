@@ -1,6 +1,6 @@
 ## Donia Majjedi
 
-**Software engineer — full-stack and mobile development.** Tunis, Tunisia.
+**Software engineer , full-stack and mobile development.** Tunis, Tunisia.
 
 I work on a consumer mobile application in production, built with Flutter,
 Firebase and Stripe. My work there covers the product as much as the things
@@ -18,20 +18,20 @@ Android build pipeline on Azure DevOps.
 
 ### Selected work
 
-**[Ordely](https://github.com/bourawi12/Ordely)** — an autonomous AI sales and
+**[Ordely](https://github.com/bourawi12/Ordely)** : an autonomous AI sales and
 order agent for B2B e-commerce, built as a multi-tenant SaaS. I built the
 real-time notification layer over WebSockets, CSV order import, the call
 orchestration feature and account management.
 → [my commits](https://github.com/bourawi12/Ordely/commits?author=doniaMajjedi)
 
-**[MovieApp](https://github.com/OnsChebi/MovieApp)** — a movie recommendation
+**[MovieApp](https://github.com/OnsChebi/MovieApp)** : a movie recommendation
 app in Flutter and Firebase: authentication, movie details, a video player and
 a ChatGPT-based recommendation feature.
 → [my commits](https://github.com/OnsChebi/MovieApp/commits?author=doniaMajjedi)
 
 Both are team projects, pinned above as the original repositories.
 
-### Certifications
+### Training
 
 AWS Certified Cloud Practitioner · ISTQB Certified Tester, Foundation Level ·
 RHCSA · OCA Java SE · PCAP
